@@ -1,0 +1,15 @@
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/CameraRental.GeneratedMSBuildEditorConfig.editorconfig
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/CameraRental.AssemblyInfoInputs.cache
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/CameraRental.AssemblyInfo.cs
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/CameraRental.csproj.CoreCompileInputs.cache
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/CameraRental.sourcelink.json
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/bin/Debug/net9.0/CameraRental
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/bin/Debug/net9.0/CameraRental.deps.json
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/bin/Debug/net9.0/CameraRental.runtimeconfig.json
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/bin/Debug/net9.0/CameraRental.dll
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/bin/Debug/net9.0/CameraRental.pdb
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/CameraRental.dll
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/refint/CameraRental.dll
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/CameraRental.pdb
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/CameraRental.genruntimeconfig.cache
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental/obj/Debug/net9.0/ref/CameraRental.dll

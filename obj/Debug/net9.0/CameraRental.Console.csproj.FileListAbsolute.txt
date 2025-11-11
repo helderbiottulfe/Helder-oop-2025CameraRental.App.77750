@@ -1,0 +1,5 @@
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental.Console/obj/Debug/net9.0/CameraRental.Console.GeneratedMSBuildEditorConfig.editorconfig
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental.Console/obj/Debug/net9.0/CameraRental.Console.AssemblyInfoInputs.cache
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental.Console/obj/Debug/net9.0/CameraRental.Console.AssemblyInfo.cs
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental.Console/obj/Debug/net9.0/CameraRental.Console.csproj.CoreCompileInputs.cache
+/Users/helderbiottulfe/RiderProjects/oop-2025-CameraRental.APP -77750/CameraRental.Console/obj/Debug/net9.0/CameraRental.Console.sourcelink.json
